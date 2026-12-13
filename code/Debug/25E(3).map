@@ -1,0 +1,982 @@
+******************************************************************************
+            TI ARM Clang Linker PC v4.0.4                      
+******************************************************************************
+>> Linked Sun Jun  7 22:08:40 2026
+
+OUTPUT FILE NAME:   <25E(3).out>
+ENTRY POINT SYMBOL: "_c_int00_noargs"  address: 000050b5
+
+
+MEMORY CONFIGURATION
+
+         name            origin    length      used     unused   attr    fill
+----------------------  --------  ---------  --------  --------  ----  --------
+  FLASH                 00000000   00020000  00006228  00019dd8  R  X
+  SRAM                  20200000   00008000  0000055b  00007aa5  RW X
+  BCR_CONFIG            41c00000   000000ff  00000000  000000ff  R   
+  BSL_CONFIG            41c00100   00000080  00000000  00000080  R   
+
+
+SEGMENT ALLOCATION MAP
+
+run origin  load origin   length   init length attrs members
+----------  ----------- ---------- ----------- ----- -------
+00000000    00000000    00005818   00005818    r-x
+  00000000    00000000    000000c0   000000c0    r-- .intvecs
+  000000c0    000000c0    00005758   00005758    r-x .text
+00005820    00005820    00000a10   00000a10    r--
+  00005820    00005820    000009e0   000009e0    r-- .rodata
+  00006200    00006200    00000030   00000030    r-- .cinit
+20200000    20200000    0000035b   00000000    rw-
+  20200000    20200000    0000034c   00000000    rw- .bss
+  2020034c    2020034c    0000000f   00000000    rw- .data
+20207e00    20207e00    00000200   00000000    rw-
+  20207e00    20207e00    00000200   00000000    rw- .stack
+
+
+SECTION ALLOCATION MAP
+
+ output                                  attributes/
+section   page    origin      length       input sections
+--------  ----  ----------  ----------   ----------------
+.intvecs   0    00000000    000000c0     
+                  00000000    000000c0     startup_mspm0g350x_ticlang.o (.intvecs)
+
+.text      0    000000c0    00005758     
+                  000000c0    000009d0     libc.a : _printfi.c.obj (.text:__TI_printfi)
+                  00000a90    000003a4     mytask.o (.text.zhuizhong)
+                  00000e34    0000034c     Grayscale.o (.text.Gray_forward)
+                  00001180    000002bc     mytask.o (.text.task5)
+                  0000143c    0000023c     mytask.o (.text.task4)
+                  00001678    00000230     Step_Motor.o (.text.transimit)
+                  000018a8    00000220     libc.a : _printfi.c.obj (.text._pconv_a)
+                  00001ac8    000001ec     ti_msp_dl_config.o (.text.SYSCFG_DL_GPIO_init)
+                  00001cb4    000001dc     libc.a : _printfi.c.obj (.text._pconv_g)
+                  00001e90    000001b8     mytask.o (.text.task1)
+                  00002048    00000192     libclang_rt.builtins.a : adddf3.S.obj (.text.adddf3_subdf3)
+                  000021da    00000002                            : aeabi_div0.c.obj (.text.__aeabi_idiv0)
+                  000021dc    00000178     key.o (.text.KEY_Scan)
+                  00002354    00000178     pid.o (.text.PID_Calc)
+                  000024cc    0000015c     Motor.o (.text.Motor_Set)
+                  00002628    00000148     Motor.o (.text.TS)
+                  00002770    0000013c     libc.a : _printfi.c.obj (.text.fcvt)
+                  000028ac    00000134     mytask.o (.text.task2)
+                  000029e0    00000134     mytask.o (.text.task3)
+                  00002b14    00000120     libc.a : _printfi.c.obj (.text._pconv_e)
+                  00002c34    0000011c     main.o (.text.main)
+                  00002d50    00000118     oled_software_i2c.o (.text.OLED_ShowChar)
+                  00002e68    00000114     pid.o (.text.PID_realize)
+                  00002f7c    0000010c     libclang_rt.builtins.a : divdf3.S.obj (.text.__divdf3)
+                  00003088    00000108     Step_Motor.o (.text.StepMotor_SetRPM)
+                  00003190    00000104     driverlib.a : dl_timer.o (.text.DL_Timer_initFourCCPWMMode)
+                  00003294    000000fc                 : dl_timer.o (.text.DL_Timer_initTimerMode)
+                  00003390    000000fc     Encoder.o (.text.GROUP1_IRQHandler)
+                  0000348c    000000fc     oled_software_i2c.o (.text.OLED_Init)
+                  00003588    000000e4     libclang_rt.builtins.a : muldf3.S.obj (.text.__muldf3)
+                  0000366c    000000dc     driverlib.a : dl_sysctl_mspm0g1x0x_g3x0x.o (.text.DL_SYSCTL_configSYSPLL)
+                  00003748    000000d8     libc.a : s_scalbn.c.obj (.text.scalbn)
+                  00003820    000000d8     libclang_rt.builtins.a : addsf3.S.obj (.text)
+                  000038f8    000000c8     Encoder.o (.text.Encoder_Dispose_IT_10MS)
+                  000039c0    000000a2     libclang_rt.builtins.a : udivmoddi4.S.obj (.text)
+                  00003a62    00000002                            : aeabi_div0.c.obj (.text.__aeabi_ldiv0)
+                  00003a64    00000094     Grayscale.o (.text.GrayState)
+                  00003af8    0000008c     pid.o (.text.PID_Init)
+                  00003b84    0000008c     ti_msp_dl_config.o (.text.SYSCFG_DL_PWM_AB_init)
+                  00003c10    0000008c     ti_msp_dl_config.o (.text.SYSCFG_DL_initPower)
+                  00003c9c    0000008c     libclang_rt.builtins.a : mulsf3.S.obj (.text.__mulsf3)
+                  00003d28    00000084     Timer.o (.text.TIMG0_IRQHandler)
+                  00003dac    00000084     Encoder.o (.text.__NVIC_SetPriority)
+                  00003e30    00000084     clock.o (.text.__NVIC_SetPriority)
+                  00003eb4    00000082     libclang_rt.builtins.a : divsf3.S.obj (.text.__divsf3)
+                  00003f36    00000002     --HOLE-- [fill = 0]
+                  00003f38    00000080     oled_software_i2c.o (.text.Send_Byte)
+                  00003fb8    0000007c     libc.a : copy_decompress_lzss.c.obj (.text:decompress:lzss)
+                  00004034    00000078     UART.o (.text.HAL_UARTEx_RxEventCallback)
+                  000040ac    00000074     libclang_rt.builtins.a : comparedf2.c.obj (.text.__gedf2)
+                  00004120    00000070     oled_software_i2c.o (.text.OLED_ShowString)
+                  00004190    00000070     ti_msp_dl_config.o (.text.SYSCFG_DL_PWM_STEP_init)
+                  00004200    0000006a     oled_software_i2c.o (.text.OLED_Clear)
+                  0000426a    00000002     --HOLE-- [fill = 0]
+                  0000426c    00000068     UART.o (.text.UART0_IRQHandler)
+                  000042d4    00000068     libclang_rt.builtins.a : comparedf2.c.obj (.text.__ledf2)
+                  0000433c    00000066     libc.a : _printfi.c.obj (.text._mcpy)
+                  000043a2    00000002     --HOLE-- [fill = 0]
+                  000043a4    00000062     libclang_rt.builtins.a : aeabi_dcmp.S.obj (.text.__aeabi_dcmp)
+                  00004406    00000002     --HOLE-- [fill = 0]
+                  00004408    00000062                            : aeabi_fcmp.S.obj (.text.__aeabi_fcmp)
+                  0000446a    00000002     --HOLE-- [fill = 0]
+                  0000446c    0000005c     libc.a : s_frexp.c.obj (.text.frexp)
+                  000044c8    00000058            : _ltoa.c.obj (.text.__TI_ltoa)
+                  00004520    00000058            : _printfi.c.obj (.text._pconv_f)
+                  00004578    00000056     oled_software_i2c.o (.text.OLED_Printf)
+                  000045ce    00000002     --HOLE-- [fill = 0]
+                  000045d0    00000056     libclang_rt.builtins.a : aeabi_idivmod.S.obj (.text.__aeabi_idivmod)
+                  00004626    00000052     libc.a : _printfi.c.obj (.text._ecpy)
+                  00004678    00000050     Motor.o (.text.MotorPidSetSpeed)
+                  000046c8    00000050     mytask.o (.text.OLED_show)
+                  00004718    00000050     clock.o (.text.SysTick_Config)
+                  00004768    0000004e     oled_software_i2c.o (.text.OLED_WR_Byte)
+                  000047b6    00000002     --HOLE-- [fill = 0]
+                  000047b8    0000004c     ti_msp_dl_config.o (.text.DL_GPIO_initDigitalInputFeatures)
+                  00004804    0000004c     ti_msp_dl_config.o (.text.DL_UART_setBaudRateDivisor)
+                  00004850    0000004a     libclang_rt.builtins.a : fixdfsi.S.obj (.text.__fixdfsi)
+                  0000489a    00000002     --HOLE-- [fill = 0]
+                  0000489c    00000048     driverlib.a : dl_uart.o (.text.DL_UART_init)
+                  000048e4    00000048     ti_msp_dl_config.o (.text.SYSCFG_DL_UART_0_init)
+                  0000492c    00000044     driverlib.a : dl_sysctl_mspm0g1x0x_g3x0x.o (.text.DL_SYSCTL_switchMCLKfromSYSOSCtoHSCLK)
+                  00004970    00000044     Motor.o (.text.Motor_Init)
+                  000049b4    00000044     Timer.o (.text.TIMG7_IRQHandler)
+                  000049f8    00000040     oled_software_i2c.o (.text.I2C_Start)
+                  00004a38    00000040     libclang_rt.builtins.a : aeabi_uidivmod.S.obj (.text.__aeabi_uidivmod)
+                  00004a78    00000040                            : extendsfdf2.S.obj (.text.__extendsfdf2)
+                  00004ab8    00000040     libc.a : atoi.c.obj (.text.atoi)
+                  00004af8    0000003c     ti_msp_dl_config.o (.text.DL_Timer_setCounterControl)
+                  00004b34    0000003c     oled_software_i2c.o (.text.OLED_Set_Pos)
+                  00004b70    0000003c     ti_msp_dl_config.o (.text.SYSCFG_DL_SYSCTL_init)
+                  00004bac    0000003c     libclang_rt.builtins.a : floatsisf.S.obj (.text.__floatsisf)
+                  00004be8    0000003c                            : comparesf2.S.obj (.text.__gtsf2)
+                  00004c24    0000003c     libc.a : autoinit.c.obj (.text:__TI_auto_init_nobinit_nopinit)
+                  00004c60    0000003a     libclang_rt.builtins.a : comparesf2.S.obj (.text.__eqsf2)
+                  00004c9a    00000002     --HOLE-- [fill = 0]
+                  00004c9c    0000003a                            : muldsi3.S.obj (.text.__muldsi3)
+                  00004cd6    00000002     --HOLE-- [fill = 0]
+                  00004cd8    00000038     ti_msp_dl_config.o (.text.SYSCFG_DL_init)
+                  00004d10    00000038     libclang_rt.builtins.a : fixsfsi.S.obj (.text.__fixsfsi)
+                  00004d48    00000034     oled_software_i2c.o (.text.I2C_Stop)
+                  00004d7c    00000034     oled_software_i2c.o (.text.I2C_WaitAck)
+                  00004db0    00000034     ti_msp_dl_config.o (.text.SYSCFG_DL_TIMER_0_init)
+                  00004de4    00000034     ti_msp_dl_config.o (.text.SYSCFG_DL_TIMER_1_init)
+                  00004e18    00000032     libclang_rt.builtins.a : fixunssfsi.S.obj (.text.__fixunssfsi)
+                  00004e4a    00000002     --HOLE-- [fill = 0]
+                  00004e4c    00000030     key.o (.text.KEY_GetFlag)
+                  00004e7c    00000030     UART.o (.text.TIMG12_IRQHandler)
+                  00004eac    00000030     libc.a : _printfi.c.obj (.text._fcpy)
+                  00004edc    0000002c     Step_Motor.o (.text.StepMotor_Init)
+                  00004f08    0000002c     UART.o (.text.__NVIC_ClearPendingIRQ)
+                  00004f34    0000002c     Encoder.o (.text.__NVIC_EnableIRQ)
+                  00004f60    0000002c     UART.o (.text.__NVIC_EnableIRQ)
+                  00004f8c    0000002c     interrupt.o (.text.__NVIC_EnableIRQ)
+                  00004fb8    0000002c     main.o (.text.__NVIC_EnableIRQ)
+                  00004fe4    0000002c     libclang_rt.builtins.a : floatsidf.S.obj (.text.__floatsidf)
+                  00005010    0000002c     libc.a : vsprintf.c.obj (.text.vsprintf)
+                  0000503c    00000028     ti_msp_dl_config.o (.text.DL_Common_updateReg)
+                  00005064    00000028     Step_Motor.o (.text.Step_MotorPidSet)
+                  0000508c    00000028     libclang_rt.builtins.a : floatunsisf.S.obj (.text.__floatunsisf)
+                  000050b4    00000028     libc.a : boot_cortex_m.c.obj (.text:_c_int00_noargs)
+                  000050dc    00000024     UART.o (.text.UART_IDLE_Init)
+                  00005100    00000024     libclang_rt.builtins.a : muldi3.S.obj (.text.__muldi3)
+                  00005124    00000022     libc.a : memccpy.c.obj (.text.memccpy)
+                  00005146    00000002     --HOLE-- [fill = 0]
+                  00005148    00000020     ti_msp_dl_config.o (.text.DL_GPIO_initPeripheralInputFunction)
+                  00005168    00000020     ti_msp_dl_config.o (.text.DL_SYSCTL_setFlashWaitState)
+                  00005188    0000001e     ti_msp_dl_config.o (.text.DL_UART_setOversampling)
+                  000051a6    00000002     --HOLE-- [fill = 0]
+                  000051a8    0000001e     libclang_rt.builtins.a : ashldi3.S.obj (.text.__ashldi3)
+                  000051c6    00000002     --HOLE-- [fill = 0]
+                  000051c8    0000001c     Encoder.o (.text.DL_GPIO_clearInterruptStatus)
+                  000051e4    0000001c     ti_msp_dl_config.o (.text.DL_GPIO_clearInterruptStatus)
+                  00005200    0000001c     ti_msp_dl_config.o (.text.DL_GPIO_enableInterrupt)
+                  0000521c    0000001c     ti_msp_dl_config.o (.text.DL_GPIO_initPeripheralOutputFunction)
+                  00005238    0000001c     ti_msp_dl_config.o (.text.DL_GPIO_setLowerPinsPolarity)
+                  00005254    0000001c     ti_msp_dl_config.o (.text.DL_GPIO_setUpperPinsInputFilter)
+                  00005270    0000001c     ti_msp_dl_config.o (.text.DL_SYSCTL_setSYSOSCFreq)
+                  0000528c    0000001c     ti_msp_dl_config.o (.text.DL_SYSCTL_setULPCLKDivider)
+                  000052a8    0000001c     ti_msp_dl_config.o (.text.DL_Timer_enableInterrupt)
+                  000052c4    0000001c     driverlib.a : dl_timer.o (.text.DL_Timer_setCaptCompUpdateMethod)
+                  000052e0    0000001c                 : dl_timer.o (.text.DL_Timer_setClockConfig)
+                  000052fc    0000001c     ti_msp_dl_config.o (.text.DL_UART_enableInterrupt)
+                  00005318    0000001c     interrupt.o (.text.Interrupt_Init)
+                  00005334    0000001c     Encoder.o (.text.MotorMileage_Reset)
+                  00005350    00000018     ti_msp_dl_config.o (.text.DL_GPIO_enableOutput)
+                  00005368    00000018     ti_msp_dl_config.o (.text.DL_GPIO_enablePower)
+                  00005380    00000018     Encoder.o (.text.DL_GPIO_getEnabledInterruptStatus)
+                  00005398    00000018     ti_msp_dl_config.o (.text.DL_GPIO_initDigitalOutput)
+                  000053b0    00000018     ti_msp_dl_config.o (.text.DL_GPIO_reset)
+                  000053c8    00000018     Motor.o (.text.DL_GPIO_setPins)
+                  000053e0    00000018     Step_Motor.o (.text.DL_GPIO_setPins)
+                  000053f8    00000018     mytask.o (.text.DL_GPIO_setPins)
+                  00005410    00000018     oled_software_i2c.o (.text.DL_GPIO_setPins)
+                  00005428    00000018     ti_msp_dl_config.o (.text.DL_GPIO_setUpperPinsPolarity)
+                  00005440    00000018     main.o (.text.DL_GPIO_togglePins)
+                  00005458    00000018     ti_msp_dl_config.o (.text.DL_SYSCTL_setBORThreshold)
+                  00005470    00000018     ti_msp_dl_config.o (.text.DL_Timer_enablePower)
+                  00005488    00000018     ti_msp_dl_config.o (.text.DL_Timer_reset)
+                  000054a0    00000018     driverlib.a : dl_timer.o (.text.DL_Timer_setCaptureCompareOutCtl)
+                  000054b8    00000018     Step_Motor.o (.text.DL_Timer_setLoadValue)
+                  000054d0    00000018     Step_Motor.o (.text.DL_Timer_startCounter)
+                  000054e8    00000018     UART.o (.text.DL_Timer_startCounter)
+                  00005500    00000018     main.o (.text.DL_Timer_startCounter)
+                  00005518    00000018     UART.o (.text.DL_Timer_stopCounter)
+                  00005530    00000018     ti_msp_dl_config.o (.text.DL_UART_enablePower)
+                  00005548    00000018     ti_msp_dl_config.o (.text.DL_UART_reset)
+                  00005560    00000018     Encoder.o (.text.Encoder_Init)
+                  00005578    00000018     clock.o (.text.SysTick_Init)
+                  00005590    00000018     libc.a : vsprintf.c.obj (.text._outs)
+                  000055a8    00000016     Encoder.o (.text.DL_GPIO_readPins)
+                  000055be    00000016     Grayscale.o (.text.DL_GPIO_readPins)
+                  000055d4    00000016     key.o (.text.DL_GPIO_readPins)
+                  000055ea    00000016     ti_msp_dl_config.o (.text.DL_UART_enable)
+                  00005600    00000016     libc.a : copy_zero_init.c.obj (.text:decompress:ZI:__TI_zero_init_nomemset)
+                  00005616    00000014     Motor.o (.text.DL_GPIO_clearPins)
+                  0000562a    00000014     Step_Motor.o (.text.DL_GPIO_clearPins)
+                  0000563e    00000014     oled_software_i2c.o (.text.DL_GPIO_clearPins)
+                  00005652    00000014     ti_msp_dl_config.o (.text.DL_GPIO_clearPins)
+                  00005666    00000002     --HOLE-- [fill = 0]
+                  00005668    00000014     ti_msp_dl_config.o (.text.DL_SYSCTL_disableSYSPLL)
+                  0000567c    00000014     ti_msp_dl_config.o (.text.DL_Timer_enableClock)
+                  00005690    00000014     ti_msp_dl_config.o (.text.DL_Timer_setCCPDirection)
+                  000056a4    00000014     UART.o (.text.DL_UART_receiveData)
+                  000056b8    00000014     libclang_rt.builtins.a : aeabi_uldivmod.S.obj (.text.__aeabi_uldivmod)
+                  000056cc    00000014     libc.a : _printfi.c.obj (.text.strchr)
+                  000056e0    00000012     Timer.o (.text.DL_Timer_getPendingInterrupt)
+                  000056f2    00000012     UART.o (.text.DL_Timer_getPendingInterrupt)
+                  00005704    00000012     UART.o (.text.DL_UART_getPendingInterrupt)
+                  00005716    00000012     driverlib.a : dl_uart.o (.text.DL_UART_setClockConfig)
+                  00005728    00000012     libc.a : memcpy16.S.obj (.text:TI_memcpy_small)
+                  0000573a    00000012            : copy_decompress_none.c.obj (.text:decompress:none)
+                  0000574c    00000010     ti_msp_dl_config.o (.text.DL_SYSCTL_disableHFXT)
+                  0000575c    00000010     driverlib.a : dl_timer.o (.text.DL_Timer_setCaptureCompareValue)
+                  0000576c    00000010     interrupt.o (.text.SysTick_Handler)
+                  0000577c    00000010     libc.a : wcslen.c.obj (.text.wcslen)
+                  0000578c    0000000e     libclang_rt.builtins.a : aeabi_memset.S.obj (.text.__aeabi_memset)
+                  0000579a    0000000e     libc.a : _printfi.c.obj (.text.strlen)
+                  000057a8    0000000e            : memset16.S.obj (.text:TI_memset_small)
+                  000057b6    0000000a     driverlib.a : dl_common.o (.text.DL_Common_delayCycles)
+                  000057c0    0000000a     libc.a : _printfi.c.obj (.text.OUTLINED_FUNCTION_0)
+                  000057ca    00000002     --HOLE-- [fill = 0]
+                  000057cc    00000010     libclang_rt.builtins.a : adddf3.S.obj (.tramp.__aeabi_dsub.1)
+                  000057dc    0000000a     libc.a : _printfi.c.obj (.text.OUTLINED_FUNCTION_1)
+                  000057e6    0000000a            : vsprintf.c.obj (.text._outc)
+                  000057f0    00000008            : aeabi_portable.c.obj (.text.__aeabi_errno_addr)
+                  000057f8    00000008     libclang_rt.builtins.a : aeabi_memcpy.S.obj (.text.__aeabi_memcpy)
+                  00005800    00000006     libc.a : exit.c.obj (.text:abort)
+                  00005806    00000004     startup_mspm0g350x_ticlang.o (.text.Default_Handler)
+                  0000580a    00000004     libsysbm.a : hostexit.c.obj (.text.HOSTexit)
+                  0000580e    00000004     startup_mspm0g350x_ticlang.o (.text.Reset_Handler)
+                  00005812    00000004     libc.a : pre_init.c.obj (.text._system_pre_init)
+                  00005816    00000002     --HOLE-- [fill = 0]
+
+.cinit     0    00006200    00000030     
+                  00006200    0000000c     (__TI_handler_table)
+                  0000620c    00000009     (.cinit..data.load) [load image, compression = lzss]
+                  00006215    00000003     --HOLE-- [fill = 0]
+                  00006218    00000008     (.cinit..bss.load) [load image, compression = zero_init]
+                  00006220    00000010     (__TI_cinit_table)
+
+.rodata    0    00005820    000009e0     
+                  00005820    000005f0     oled_software_i2c.o (.rodata.asc2_1608)
+                  00005e10    00000228     oled_software_i2c.o (.rodata.asc2_0806)
+                  00006038    00000008     ti_msp_dl_config.o (.rodata.gPWM_ABConfig)
+                  00006040    00000101     libc.a : aeabi_ctype.S.obj (.rodata:__aeabi_ctype_table_)
+                  00006141    00000003     ti_msp_dl_config.o (.rodata.gPWM_ABClockConfig)
+                  00006144    00000028     ti_msp_dl_config.o (.rodata.gSYSPLLConfig)
+                  0000616c    00000014     ti_msp_dl_config.o (.rodata.gTIMER_0TimerConfig)
+                  00006180    00000014     ti_msp_dl_config.o (.rodata.gTIMER_1TimerConfig)
+                  00006194    00000013     mytask.o (.rodata.str1.3343671635265149153.1)
+                  000061a7    00000011     libc.a : _printfi.c.obj (.rodata.str1.10348868589481759720.1)
+                  000061b8    00000011            : _printfi.c.obj (.rodata.str1.15363888844622738466.1)
+                  000061c9    00000010     mytask.o (.rodata.str1.6703166007379730258.1)
+                  000061d9    00000001     --HOLE-- [fill = 0]
+                  000061da    0000000a     ti_msp_dl_config.o (.rodata.gUART_0Config)
+                  000061e4    00000008     ti_msp_dl_config.o (.rodata.gPWM_STEPConfig)
+                  000061ec    00000003     ti_msp_dl_config.o (.rodata.gPWM_STEPClockConfig)
+                  000061ef    00000003     ti_msp_dl_config.o (.rodata.gTIMER_0ClockConfig)
+                  000061f2    00000003     ti_msp_dl_config.o (.rodata.gTIMER_1ClockConfig)
+                  000061f5    00000002     ti_msp_dl_config.o (.rodata.gUART_0ClockConfig)
+                  000061f7    00000009     --HOLE-- [fill = 0]
+
+.init_array 
+*          0    00000000    00000000     UNINITIALIZED
+
+.binit     0    00000000    00000000     
+
+.bss       0    20200000    0000034c     UNINITIALIZED
+                  20200000    000000c8     (.common:UART_Buff)
+                  202000c8    000000a0     (.common:gPWM_ABBackup)
+                  20200168    000000a0     (.common:gPWM_STEPBackup)
+                  20200208    00000064     (.common:KEY)
+                  2020026c    00000030     (.common:Motor1_Speed_PID)
+                  2020029c    00000030     (.common:Motor2_Speed_PID)
+                  202002cc    00000030     (.common:Step_Motor_PID)
+                  202002fc    0000000c     (.common:Param)
+                  20200308    0000000a     (.common:Flag)
+                  20200312    00000008     (.common:H)
+                  2020031a    00000002     (.common:data1)
+                  2020031c    00000004     (.common:Encoder1_MileageMM)
+                  20200320    00000004     (.common:Encoder1_PulseNum)
+                  20200324    00000004     (.common:Encoder1_SpeedMM)
+                  20200328    00000004     (.common:Encoder2_MileageMM)
+                  2020032c    00000004     (.common:Encoder2_PulseNum)
+                  20200330    00000004     (.common:Encoder2_SpeedMM)
+                  20200334    00000004     (.common:MileageAverage)
+                  20200338    00000004     (.common:RPM)
+                  2020033c    00000004     (.common:UART_Buff_Length)
+                  20200340    00000004     (.common:actual_x)
+                  20200344    00000004     (.common:step)
+                  20200348    00000004     (.common:tick_ms)
+
+.data      0    2020034c    0000000f     UNINITIALIZED
+                  2020034c    00000004     Step_Motor.o (.data.Fre)
+                  20200350    00000004     libc.a : aeabi_portable.c.obj (.data.__aeabi_errno)
+                  20200354    00000004     Step_Motor.o (.data.target_pulse1)
+                  20200358    00000001     Motor.o (.data.TS_Flag)
+                  20200359    00000001     mytask.o (.data.circles)
+                  2020035a    00000001     interrupt.o (.data.enable_group1_irq)
+
+.stack     0    20207e00    00000200     UNINITIALIZED
+                  20207e00    00000004     libc.a : boot_cortex_m.c.obj (.stack)
+                  20207e04    000001fc     --HOLE--
+
+__llvm_prf_cnts 
+*          0    20200000    00000000     UNINITIALIZED
+
+__llvm_prf_bits 
+*          0    20200000    00000000     UNINITIALIZED
+
+MODULE SUMMARY
+
+       Module                         code    ro data   rw data
+       ------                         ----    -------   -------
+    .\
+       mytask.o                       3364    35        27     
+       ti_msp_dl_config.o             2132    120       320    
+       Grayscale.o                    1014    0         8      
+       Step_Motor.o                   1000    0         12     
+       pid.o                          792     0         144    
+       Motor.o                        868     0         1      
+       Encoder.o                      754     0         28     
+       UART.o                         500     0         210    
+       key.o                          446     0         100    
+       main.o                         376     0         0      
+       Timer.o                        218     0         0      
+       startup_mspm0g350x_ticlang.o   8       192       0      
+    +--+------------------------------+-------+---------+---------+
+       Total:                         11472   347       850    
+                                                               
+    .\Drivers\MSPM0\
+       clock.o                        236     0         4      
+       interrupt.o                    88      0         1      
+    +--+------------------------------+-------+---------+---------+
+       Total:                         324     0         5      
+                                                               
+    .\Drivers\OLED_Software_I2C\
+       oled_software_i2c.o            1314    2072      0      
+    +--+------------------------------+-------+---------+---------+
+       Total:                         1314    2072      0      
+                                                               
+    C:/ti/mspm0_sdk_2_08_00_04/source/ti/driverlib/lib/ticlang/m0p/mspm0g1x0x_g3x0x/driverlib.a
+       dl_timer.o                     608     0         0      
+       dl_sysctl_mspm0g1x0x_g3x0x.o   288     0         0      
+       dl_uart.o                      90      0         0      
+       dl_common.o                    10      0         0      
+    +--+------------------------------+-------+---------+---------+
+       Total:                         996     0         0      
+                                                               
+    C:\ti\ccs2040\ccs\tools\compiler\ti-cgt-armllvm_4.0.4.LTS\lib\armv6m-ti-none-eabi/c/libc.a
+       _printfi.c.obj                 4510    34        0      
+       aeabi_ctype.S.obj              0       257       0      
+       s_scalbn.c.obj                 216     0         0      
+       copy_decompress_lzss.c.obj     124     0         0      
+       s_frexp.c.obj                  92      0         0      
+       _ltoa.c.obj                    88      0         0      
+       vsprintf.c.obj                 78      0         0      
+       atoi.c.obj                     64      0         0      
+       autoinit.c.obj                 60      0         0      
+       boot_cortex_m.c.obj            40      0         0      
+       memccpy.c.obj                  34      0         0      
+       copy_zero_init.c.obj           22      0         0      
+       copy_decompress_none.c.obj     18      0         0      
+       memcpy16.S.obj                 18      0         0      
+       wcslen.c.obj                   16      0         0      
+       memset16.S.obj                 14      0         0      
+       aeabi_portable.c.obj           8       0         4      
+       exit.c.obj                     6       0         0      
+       pre_init.c.obj                 4       0         0      
+    +--+------------------------------+-------+---------+---------+
+       Total:                         5412    291       4      
+                                                               
+    C:\ti\ccs2040\ccs\tools\compiler\ti-cgt-armllvm_4.0.4.LTS\lib\armv6m-ti-none-eabi/c/libsysbm.a
+       hostexit.c.obj                 4       0         0      
+    +--+------------------------------+-------+---------+---------+
+       Total:                         4       0         0      
+                                                               
+    C:\ti\ccs2040\ccs\tools\compiler\ti-cgt-armllvm_4.0.4.LTS\lib\armv6m-ti-none-eabi/libclang_rt.builtins.a
+       adddf3.S.obj                   418     0         0      
+       divdf3.S.obj                   268     0         0      
+       muldf3.S.obj                   228     0         0      
+       comparedf2.c.obj               220     0         0      
+       addsf3.S.obj                   216     0         0      
+       udivmoddi4.S.obj               162     0         0      
+       mulsf3.S.obj                   140     0         0      
+       divsf3.S.obj                   130     0         0      
+       comparesf2.S.obj               118     0         0      
+       aeabi_dcmp.S.obj               98      0         0      
+       aeabi_fcmp.S.obj               98      0         0      
+       aeabi_idivmod.S.obj            86      0         0      
+       fixdfsi.S.obj                  74      0         0      
+       aeabi_uidivmod.S.obj           64      0         0      
+       extendsfdf2.S.obj              64      0         0      
+       floatsisf.S.obj                60      0         0      
+       muldsi3.S.obj                  58      0         0      
+       fixsfsi.S.obj                  56      0         0      
+       fixunssfsi.S.obj               50      0         0      
+       floatsidf.S.obj                44      0         0      
+       floatunsisf.S.obj              40      0         0      
+       muldi3.S.obj                   36      0         0      
+       ashldi3.S.obj                  30      0         0      
+       aeabi_uldivmod.S.obj           20      0         0      
+       aeabi_memset.S.obj             14      0         0      
+       aeabi_memcpy.S.obj             8       0         0      
+       aeabi_div0.c.obj               4       0         0      
+    +--+------------------------------+-------+---------+---------+
+       Total:                         2804    0         0      
+                                                               
+       Stack:                         0       0         512    
+       Linker Generated:              0       45        0      
+    +--+------------------------------+-------+---------+---------+
+       Grand Total:                   22326   2755      1371   
+
+
+LINKER GENERATED COPY TABLES
+
+__TI_cinit_table @ 00006220 records: 2, size/record: 8, table size: 16
+	.data: load addr=0000620c, load size=00000009 bytes, run addr=2020034c, run size=0000000f bytes, compression=lzss
+	.bss: load addr=00006218, load size=00000008 bytes, run addr=20200000, run size=0000034c bytes, compression=zero_init
+
+
+LINKER GENERATED HANDLER TABLE
+
+__TI_handler_table @ 00006200 records: 3, size/record: 4, table size: 12
+	index: 0, handler: __TI_decompress_lzss
+	index: 1, handler: __TI_decompress_none
+	index: 2, handler: __TI_zero_init
+
+
+FAR CALL TRAMPOLINES
+
+callee name               trampoline name
+   callee addr  tramp addr   call addr  call info
+--------------  -----------  ---------  ----------------
+__aeabi_dsub              $Tramp$TT$L$PI$$__aeabi_dsub
+   00002049     000057cc     000057c8   libc.a : _printfi.c.obj (.text.OUTLINED_FUNCTION_0)
+
+[1 trampolines]
+[1 trampoline calls]
+
+
+GLOBAL SYMBOLS: SORTED ALPHABETICALLY BY Name 
+
+address   name                                 
+-------   ----                                 
+00005807  ADC0_IRQHandler                      
+00005807  ADC1_IRQHandler                      
+00005807  AES_IRQHandler                       
+0000580a  C$$EXIT                              
+00005807  CANFD0_IRQHandler                    
+00005807  DAC0_IRQHandler                      
+000057b7  DL_Common_delayCycles                
+0000366d  DL_SYSCTL_configSYSPLL               
+0000492d  DL_SYSCTL_switchMCLKfromSYSOSCtoHSCLK
+00003191  DL_Timer_initFourCCPWMMode           
+00003295  DL_Timer_initTimerMode               
+000052c5  DL_Timer_setCaptCompUpdateMethod     
+000054a1  DL_Timer_setCaptureCompareOutCtl     
+0000575d  DL_Timer_setCaptureCompareValue      
+000052e1  DL_Timer_setClockConfig              
+0000489d  DL_UART_init                         
+00005717  DL_UART_setClockConfig               
+00005807  DMA_IRQHandler                       
+00005807  Default_Handler                      
+2020031c  Encoder1_MileageMM                   
+20200320  Encoder1_PulseNum                    
+20200324  Encoder1_SpeedMM                     
+20200328  Encoder2_MileageMM                   
+2020032c  Encoder2_PulseNum                    
+20200330  Encoder2_SpeedMM                     
+000038f9  Encoder_Dispose_IT_10MS              
+00005561  Encoder_Init                         
+20200308  Flag                                 
+2020034c  Fre                                  
+00005807  GROUP0_IRQHandler                    
+00003391  GROUP1_IRQHandler                    
+00003a65  GrayState                            
+00000e35  Gray_forward                         
+20200312  H                                    
+00004035  HAL_UARTEx_RxEventCallback           
+0000580b  HOSTexit                             
+00005807  HardFault_Handler                    
+00005807  I2C0_IRQHandler                      
+00005807  I2C1_IRQHandler                      
+000049f9  I2C_Start                            
+00004d49  I2C_Stop                             
+00004d7d  I2C_WaitAck                          
+00005319  Interrupt_Init                       
+20200208  KEY                                  
+00004e4d  KEY_GetFlag                          
+000021dd  KEY_Scan                             
+20200334  MileageAverage                       
+2020026c  Motor1_Speed_PID                     
+2020029c  Motor2_Speed_PID                     
+00005335  MotorMileage_Reset                   
+00004679  MotorPidSetSpeed                     
+00004971  Motor_Init                           
+000024cd  Motor_Set                            
+00005807  NMI_Handler                          
+00004201  OLED_Clear                           
+0000348d  OLED_Init                            
+00004579  OLED_Printf                          
+00004b35  OLED_Set_Pos                         
+00002d51  OLED_ShowChar                        
+00004121  OLED_ShowString                      
+00004769  OLED_WR_Byte                         
+000046c9  OLED_show                            
+00002355  PID_Calc                             
+00003af9  PID_Init                             
+00002e69  PID_realize                          
+202002fc  Param                                
+00005807  PendSV_Handler                       
+20200338  RPM                                  
+00005807  RTC_IRQHandler                       
+0000580f  Reset_Handler                        
+00005807  SPI0_IRQHandler                      
+00005807  SPI1_IRQHandler                      
+00005807  SVC_Handler                          
+00001ac9  SYSCFG_DL_GPIO_init                  
+00003b85  SYSCFG_DL_PWM_AB_init                
+00004191  SYSCFG_DL_PWM_STEP_init              
+00004b71  SYSCFG_DL_SYSCTL_init                
+00004db1  SYSCFG_DL_TIMER_0_init               
+00004de5  SYSCFG_DL_TIMER_1_init               
+000048e5  SYSCFG_DL_UART_0_init                
+00004cd9  SYSCFG_DL_init                       
+00003c11  SYSCFG_DL_initPower                  
+00003f39  Send_Byte                            
+00004edd  StepMotor_Init                       
+00003089  StepMotor_SetRPM                     
+00005065  Step_MotorPidSet                     
+202002cc  Step_Motor_PID                       
+0000576d  SysTick_Handler                      
+00005579  SysTick_Init                         
+00005807  TIMA0_IRQHandler                     
+00005807  TIMA1_IRQHandler                     
+00003d29  TIMG0_IRQHandler                     
+00004e7d  TIMG12_IRQHandler                    
+00005807  TIMG6_IRQHandler                     
+000049b5  TIMG7_IRQHandler                     
+00005807  TIMG8_IRQHandler                     
+00005729  TI_memcpy_small                      
+000057a9  TI_memset_small                      
+00002629  TS                                   
+20200358  TS_Flag                              
+0000426d  UART0_IRQHandler                     
+00005807  UART1_IRQHandler                     
+00005807  UART2_IRQHandler                     
+00005807  UART3_IRQHandler                     
+20200000  UART_Buff                            
+2020033c  UART_Buff_Length                     
+000050dd  UART_IDLE_Init                       
+20208000  __STACK_END                          
+00000200  __STACK_SIZE                         
+00000000  __TI_ATRegion0_region_sz             
+00000000  __TI_ATRegion0_src_addr              
+00000000  __TI_ATRegion0_trg_addr              
+00000000  __TI_ATRegion1_region_sz             
+00000000  __TI_ATRegion1_src_addr              
+00000000  __TI_ATRegion1_trg_addr              
+00000000  __TI_ATRegion2_region_sz             
+00000000  __TI_ATRegion2_src_addr              
+00000000  __TI_ATRegion2_trg_addr              
+00006220  __TI_CINIT_Base                      
+00006230  __TI_CINIT_Limit                     
+00006230  __TI_CINIT_Warm                      
+00006200  __TI_Handler_Table_Base              
+0000620c  __TI_Handler_Table_Limit             
+00004c25  __TI_auto_init_nobinit_nopinit       
+00003fb9  __TI_decompress_lzss                 
+0000573b  __TI_decompress_none                 
+000044c9  __TI_ltoa                            
+ffffffff  __TI_pprof_out_hndl                  
+000000c1  __TI_printfi                         
+ffffffff  __TI_prof_data_size                  
+ffffffff  __TI_prof_data_start                 
+00000000  __TI_static_base__                   
+00005601  __TI_zero_init_nomemset              
+00002053  __adddf3                             
+0000382b  __addsf3                             
+00006040  __aeabi_ctype_table_                 
+00006040  __aeabi_ctype_table_C                
+00004851  __aeabi_d2iz                         
+00002053  __aeabi_dadd                         
+000043a5  __aeabi_dcmpeq                       
+000043e1  __aeabi_dcmpge                       
+000043f5  __aeabi_dcmpgt                       
+000043cd  __aeabi_dcmple                       
+000043b9  __aeabi_dcmplt                       
+00002f7d  __aeabi_ddiv                         
+00003589  __aeabi_dmul                         
+00002049  __aeabi_dsub                         
+20200350  __aeabi_errno                        
+000057f1  __aeabi_errno_addr                   
+00004a79  __aeabi_f2d                          
+00004d11  __aeabi_f2iz                         
+00004e19  __aeabi_f2uiz                        
+0000382b  __aeabi_fadd                         
+00004409  __aeabi_fcmpeq                       
+00004445  __aeabi_fcmpge                       
+00004459  __aeabi_fcmpgt                       
+00004431  __aeabi_fcmple                       
+0000441d  __aeabi_fcmplt                       
+00003eb5  __aeabi_fdiv                         
+00003c9d  __aeabi_fmul                         
+00003821  __aeabi_fsub                         
+00004fe5  __aeabi_i2d                          
+00004bad  __aeabi_i2f                          
+000045d1  __aeabi_idiv                         
+000021db  __aeabi_idiv0                        
+000045d1  __aeabi_idivmod                      
+00003a63  __aeabi_ldiv0                        
+000051a9  __aeabi_llsl                         
+00005101  __aeabi_lmul                         
+000057f9  __aeabi_memcpy                       
+000057f9  __aeabi_memcpy4                      
+000057f9  __aeabi_memcpy8                      
+0000578d  __aeabi_memset                       
+0000578d  __aeabi_memset4                      
+0000578d  __aeabi_memset8                      
+0000508d  __aeabi_ui2f                         
+00004a39  __aeabi_uidiv                        
+00004a39  __aeabi_uidivmod                     
+000056b9  __aeabi_uldivmod                     
+000051a9  __ashldi3                            
+ffffffff  __binit__                            
+000042d5  __cmpdf2                             
+00004c61  __cmpsf2                             
+00002f7d  __divdf3                             
+00003eb5  __divsf3                             
+000042d5  __eqdf2                              
+00004c61  __eqsf2                              
+00004a79  __extendsfdf2                        
+00004851  __fixdfsi                            
+00004d11  __fixsfsi                            
+00004e19  __fixunssfsi                         
+00004fe5  __floatsidf                          
+00004bad  __floatsisf                          
+0000508d  __floatunsisf                        
+000040ad  __gedf2                              
+00004be9  __gesf2                              
+000040ad  __gtdf2                              
+00004be9  __gtsf2                              
+000042d5  __ledf2                              
+00004c61  __lesf2                              
+000042d5  __ltdf2                              
+00004c61  __ltsf2                              
+UNDEFED   __mpu_init                           
+00003589  __muldf3                             
+00005101  __muldi3                             
+00004c9d  __muldsi3                            
+00003c9d  __mulsf3                             
+000042d5  __nedf2                              
+00004c61  __nesf2                              
+20207e00  __stack                              
+20200000  __start___llvm_prf_bits              
+20200000  __start___llvm_prf_cnts              
+20200000  __stop___llvm_prf_bits               
+20200000  __stop___llvm_prf_cnts               
+00002049  __subdf3                             
+00003821  __subsf3                             
+000039c1  __udivmoddi4                         
+000050b5  _c_int00_noargs                      
+UNDEFED   _system_post_cinit                   
+00005813  _system_pre_init                     
+00005801  abort                                
+20200340  actual_x                             
+00005e10  asc2_0806                            
+00005820  asc2_1608                            
+00004ab9  atoi                                 
+ffffffff  binit                                
+20200359  circles                              
+2020031a  data1                                
+2020035a  enable_group1_irq                    
+0000446d  frexp                                
+0000446d  frexpl                               
+202000c8  gPWM_ABBackup                        
+20200168  gPWM_STEPBackup                      
+00000000  interruptVectors                     
+00003749  ldexp                                
+00003749  ldexpl                               
+00002c35  main                                 
+00005125  memccpy                              
+00003749  scalbn                               
+00003749  scalbnl                              
+20200344  step                                 
+20200354  target_pulse1                        
+00001e91  task1                                
+000028ad  task2                                
+000029e1  task3                                
+0000143d  task4                                
+00001181  task5                                
+20200348  tick_ms                              
+00001679  transimit                            
+00005011  vsprintf                             
+0000577d  wcslen                               
+00000a91  zhuizhong                            
+
+
+GLOBAL SYMBOLS: SORTED BY Symbol Address 
+
+address   name                                 
+-------   ----                                 
+00000000  __TI_ATRegion0_region_sz             
+00000000  __TI_ATRegion0_src_addr              
+00000000  __TI_ATRegion0_trg_addr              
+00000000  __TI_ATRegion1_region_sz             
+00000000  __TI_ATRegion1_src_addr              
+00000000  __TI_ATRegion1_trg_addr              
+00000000  __TI_ATRegion2_region_sz             
+00000000  __TI_ATRegion2_src_addr              
+00000000  __TI_ATRegion2_trg_addr              
+00000000  __TI_static_base__                   
+00000000  interruptVectors                     
+000000c1  __TI_printfi                         
+00000200  __STACK_SIZE                         
+00000a91  zhuizhong                            
+00000e35  Gray_forward                         
+00001181  task5                                
+0000143d  task4                                
+00001679  transimit                            
+00001ac9  SYSCFG_DL_GPIO_init                  
+00001e91  task1                                
+00002049  __aeabi_dsub                         
+00002049  __subdf3                             
+00002053  __adddf3                             
+00002053  __aeabi_dadd                         
+000021db  __aeabi_idiv0                        
+000021dd  KEY_Scan                             
+00002355  PID_Calc                             
+000024cd  Motor_Set                            
+00002629  TS                                   
+000028ad  task2                                
+000029e1  task3                                
+00002c35  main                                 
+00002d51  OLED_ShowChar                        
+00002e69  PID_realize                          
+00002f7d  __aeabi_ddiv                         
+00002f7d  __divdf3                             
+00003089  StepMotor_SetRPM                     
+00003191  DL_Timer_initFourCCPWMMode           
+00003295  DL_Timer_initTimerMode               
+00003391  GROUP1_IRQHandler                    
+0000348d  OLED_Init                            
+00003589  __aeabi_dmul                         
+00003589  __muldf3                             
+0000366d  DL_SYSCTL_configSYSPLL               
+00003749  ldexp                                
+00003749  ldexpl                               
+00003749  scalbn                               
+00003749  scalbnl                              
+00003821  __aeabi_fsub                         
+00003821  __subsf3                             
+0000382b  __addsf3                             
+0000382b  __aeabi_fadd                         
+000038f9  Encoder_Dispose_IT_10MS              
+000039c1  __udivmoddi4                         
+00003a63  __aeabi_ldiv0                        
+00003a65  GrayState                            
+00003af9  PID_Init                             
+00003b85  SYSCFG_DL_PWM_AB_init                
+00003c11  SYSCFG_DL_initPower                  
+00003c9d  __aeabi_fmul                         
+00003c9d  __mulsf3                             
+00003d29  TIMG0_IRQHandler                     
+00003eb5  __aeabi_fdiv                         
+00003eb5  __divsf3                             
+00003f39  Send_Byte                            
+00003fb9  __TI_decompress_lzss                 
+00004035  HAL_UARTEx_RxEventCallback           
+000040ad  __gedf2                              
+000040ad  __gtdf2                              
+00004121  OLED_ShowString                      
+00004191  SYSCFG_DL_PWM_STEP_init              
+00004201  OLED_Clear                           
+0000426d  UART0_IRQHandler                     
+000042d5  __cmpdf2                             
+000042d5  __eqdf2                              
+000042d5  __ledf2                              
+000042d5  __ltdf2                              
+000042d5  __nedf2                              
+000043a5  __aeabi_dcmpeq                       
+000043b9  __aeabi_dcmplt                       
+000043cd  __aeabi_dcmple                       
+000043e1  __aeabi_dcmpge                       
+000043f5  __aeabi_dcmpgt                       
+00004409  __aeabi_fcmpeq                       
+0000441d  __aeabi_fcmplt                       
+00004431  __aeabi_fcmple                       
+00004445  __aeabi_fcmpge                       
+00004459  __aeabi_fcmpgt                       
+0000446d  frexp                                
+0000446d  frexpl                               
+000044c9  __TI_ltoa                            
+00004579  OLED_Printf                          
+000045d1  __aeabi_idiv                         
+000045d1  __aeabi_idivmod                      
+00004679  MotorPidSetSpeed                     
+000046c9  OLED_show                            
+00004769  OLED_WR_Byte                         
+00004851  __aeabi_d2iz                         
+00004851  __fixdfsi                            
+0000489d  DL_UART_init                         
+000048e5  SYSCFG_DL_UART_0_init                
+0000492d  DL_SYSCTL_switchMCLKfromSYSOSCtoHSCLK
+00004971  Motor_Init                           
+000049b5  TIMG7_IRQHandler                     
+000049f9  I2C_Start                            
+00004a39  __aeabi_uidiv                        
+00004a39  __aeabi_uidivmod                     
+00004a79  __aeabi_f2d                          
+00004a79  __extendsfdf2                        
+00004ab9  atoi                                 
+00004b35  OLED_Set_Pos                         
+00004b71  SYSCFG_DL_SYSCTL_init                
+00004bad  __aeabi_i2f                          
+00004bad  __floatsisf                          
+00004be9  __gesf2                              
+00004be9  __gtsf2                              
+00004c25  __TI_auto_init_nobinit_nopinit       
+00004c61  __cmpsf2                             
+00004c61  __eqsf2                              
+00004c61  __lesf2                              
+00004c61  __ltsf2                              
+00004c61  __nesf2                              
+00004c9d  __muldsi3                            
+00004cd9  SYSCFG_DL_init                       
+00004d11  __aeabi_f2iz                         
+00004d11  __fixsfsi                            
+00004d49  I2C_Stop                             
+00004d7d  I2C_WaitAck                          
+00004db1  SYSCFG_DL_TIMER_0_init               
+00004de5  SYSCFG_DL_TIMER_1_init               
+00004e19  __aeabi_f2uiz                        
+00004e19  __fixunssfsi                         
+00004e4d  KEY_GetFlag                          
+00004e7d  TIMG12_IRQHandler                    
+00004edd  StepMotor_Init                       
+00004fe5  __aeabi_i2d                          
+00004fe5  __floatsidf                          
+00005011  vsprintf                             
+00005065  Step_MotorPidSet                     
+0000508d  __aeabi_ui2f                         
+0000508d  __floatunsisf                        
+000050b5  _c_int00_noargs                      
+000050dd  UART_IDLE_Init                       
+00005101  __aeabi_lmul                         
+00005101  __muldi3                             
+00005125  memccpy                              
+000051a9  __aeabi_llsl                         
+000051a9  __ashldi3                            
+000052c5  DL_Timer_setCaptCompUpdateMethod     
+000052e1  DL_Timer_setClockConfig              
+00005319  Interrupt_Init                       
+00005335  MotorMileage_Reset                   
+000054a1  DL_Timer_setCaptureCompareOutCtl     
+00005561  Encoder_Init                         
+00005579  SysTick_Init                         
+00005601  __TI_zero_init_nomemset              
+000056b9  __aeabi_uldivmod                     
+00005717  DL_UART_setClockConfig               
+00005729  TI_memcpy_small                      
+0000573b  __TI_decompress_none                 
+0000575d  DL_Timer_setCaptureCompareValue      
+0000576d  SysTick_Handler                      
+0000577d  wcslen                               
+0000578d  __aeabi_memset                       
+0000578d  __aeabi_memset4                      
+0000578d  __aeabi_memset8                      
+000057a9  TI_memset_small                      
+000057b7  DL_Common_delayCycles                
+000057f1  __aeabi_errno_addr                   
+000057f9  __aeabi_memcpy                       
+000057f9  __aeabi_memcpy4                      
+000057f9  __aeabi_memcpy8                      
+00005801  abort                                
+00005807  ADC0_IRQHandler                      
+00005807  ADC1_IRQHandler                      
+00005807  AES_IRQHandler                       
+00005807  CANFD0_IRQHandler                    
+00005807  DAC0_IRQHandler                      
+00005807  DMA_IRQHandler                       
+00005807  Default_Handler                      
+00005807  GROUP0_IRQHandler                    
+00005807  HardFault_Handler                    
+00005807  I2C0_IRQHandler                      
+00005807  I2C1_IRQHandler                      
+00005807  NMI_Handler                          
+00005807  PendSV_Handler                       
+00005807  RTC_IRQHandler                       
+00005807  SPI0_IRQHandler                      
+00005807  SPI1_IRQHandler                      
+00005807  SVC_Handler                          
+00005807  TIMA0_IRQHandler                     
+00005807  TIMA1_IRQHandler                     
+00005807  TIMG6_IRQHandler                     
+00005807  TIMG8_IRQHandler                     
+00005807  UART1_IRQHandler                     
+00005807  UART2_IRQHandler                     
+00005807  UART3_IRQHandler                     
+0000580a  C$$EXIT                              
+0000580b  HOSTexit                             
+0000580f  Reset_Handler                        
+00005813  _system_pre_init                     
+00005820  asc2_1608                            
+00005e10  asc2_0806                            
+00006040  __aeabi_ctype_table_                 
+00006040  __aeabi_ctype_table_C                
+00006200  __TI_Handler_Table_Base              
+0000620c  __TI_Handler_Table_Limit             
+00006220  __TI_CINIT_Base                      
+00006230  __TI_CINIT_Limit                     
+00006230  __TI_CINIT_Warm                      
+20200000  UART_Buff                            
+20200000  __start___llvm_prf_bits              
+20200000  __start___llvm_prf_cnts              
+20200000  __stop___llvm_prf_bits               
+20200000  __stop___llvm_prf_cnts               
+202000c8  gPWM_ABBackup                        
+20200168  gPWM_STEPBackup                      
+20200208  KEY                                  
+2020026c  Motor1_Speed_PID                     
+2020029c  Motor2_Speed_PID                     
+202002cc  Step_Motor_PID                       
+202002fc  Param                                
+20200308  Flag                                 
+20200312  H                                    
+2020031a  data1                                
+2020031c  Encoder1_MileageMM                   
+20200320  Encoder1_PulseNum                    
+20200324  Encoder1_SpeedMM                     
+20200328  Encoder2_MileageMM                   
+2020032c  Encoder2_PulseNum                    
+20200330  Encoder2_SpeedMM                     
+20200334  MileageAverage                       
+20200338  RPM                                  
+2020033c  UART_Buff_Length                     
+20200340  actual_x                             
+20200344  step                                 
+20200348  tick_ms                              
+2020034c  Fre                                  
+20200350  __aeabi_errno                        
+20200354  target_pulse1                        
+20200358  TS_Flag                              
+20200359  circles                              
+2020035a  enable_group1_irq                    
+20207e00  __stack                              
+20208000  __STACK_END                          
+ffffffff  __TI_pprof_out_hndl                  
+ffffffff  __TI_prof_data_size                  
+ffffffff  __TI_prof_data_start                 
+ffffffff  __binit__                            
+ffffffff  binit                                
+UNDEFED   __mpu_init                           
+UNDEFED   _system_post_cinit                   
+
+[252 symbols]
